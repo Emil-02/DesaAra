@@ -10,8 +10,9 @@ const DESTINASI = [
     tiket: "Rp5.000",
     jam: "Perlu dikonfirmasi",
     lokasi: "Sisi timur Desa Ara",
-    gambar: "assets/images/tebing-apparalang.svg",
-    alt: "Ilustrasi tebing cadas Apparalang menghadap laut"
+    gambar: "assets/images/tebing-apparalang.webp",
+    alt: "Wisatawan melompat dari tebing kapur Apparalang ke laut biru",
+    kredit: "Foto: Genpi / travelingyuk.com"
   },
   {
     id: "pantai-mandala-ria",
@@ -24,8 +25,9 @@ const DESTINASI = [
     tiket: "Rp5.000",
     jam: "Perlu dikonfirmasi",
     lokasi: "Pusat sentra Pinisi Desa Ara",
-    gambar: "assets/images/pantai-mandala-ria.svg",
-    alt: "Ilustrasi pantai dengan perahu Pinisi di tepian"
+    gambar: "assets/images/pantai-mandala-ria.webp",
+    alt: "Ayunan kayu menghadap pasir putih dan laut di Pantai Mandala Ria",
+    kredit: "Foto: Disparpora Kab. Bulukumba"
   },
   {
     id: "pantai-apparalang",
@@ -38,8 +40,9 @@ const DESTINASI = [
     tiket: "Rp5.000",
     jam: "Perlu dikonfirmasi",
     lokasi: "Kawasan Tebing Apparalang",
-    gambar: "assets/images/pantai-apparalang.svg",
-    alt: "Ilustrasi pantai dengan terumbu karang dan ombak"
+    gambar: "assets/images/pantai-apparalang.webp",
+    alt: "Perenang mengapung di air jernih di bawah tebing Apparalang",
+    kredit: "Foto: Genpi / IG @unielizeer"
   },
   {
     id: "gua-passohara",
@@ -52,8 +55,9 @@ const DESTINASI = [
     tiket: "Rp5.000",
     jam: "Perlu dikonfirmasi",
     lokasi: "Kawasan perbukitan kapur Desa Ara",
-    gambar: "assets/images/gua-passohara.svg",
-    alt: "Ilustrasi mulut gua dengan aliran air di dalamnya"
+    gambar: "assets/images/gua-passohara.webp",
+    alt: "Kolam air jernih berwarna toska di dalam Gua Passohara",
+    kredit: "Foto: Disparpora Kab. Bulukumba"
   },
   {
     id: "gua-sobolang",
@@ -66,8 +70,9 @@ const DESTINASI = [
     tiket: "Perlu dikonfirmasi",
     jam: "Perlu dikonfirmasi",
     lokasi: "Kawasan perbukitan kapur Desa Ara",
-    gambar: "assets/images/gua-sobolang.svg",
-    alt: "Ilustrasi gua dengan stalaktit dan cahaya masuk"
+    gambar: "assets/images/gua-sobolang.webp",
+    alt: "Formasi stalaktit dan stalagmit di dalam gua",
+    kredit: "Foto ilustrasi: Dave Bunnell / Wikimedia Commons"
   },
   {
     id: "tahura",
@@ -80,8 +85,9 @@ const DESTINASI = [
     tiket: "Perlu dikonfirmasi",
     jam: "Perlu dikonfirmasi",
     lokasi: "Kawasan hutan adat Desa Ara",
-    gambar: "assets/images/tahura.svg",
-    alt: "Ilustrasi hutan raya dengan pepohonan lebat"
+    gambar: "assets/images/tahura.webp",
+    alt: "Rindangnya kanopi hutan tropis di kawasan hutan lindung",
+    kredit: "Foto ilustrasi: Abusalwasalmanshakila / Wikimedia Commons"
   }
 ];
 

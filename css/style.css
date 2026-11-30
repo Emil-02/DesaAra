@@ -328,6 +328,11 @@ input:focus-visible {
   backdrop-filter: blur(8px);
 }
 
+.hero-caption span {
+  color: rgba(255, 255, 255, 0.68);
+  font-size: 0.74rem;
+}
+
 .section { padding: 96px 0; }
 
 .section-head { max-width: 720px; margin-bottom: 48px; }
@@ -484,6 +489,17 @@ input:focus-visible {
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.06em;
+}
+
+.card-kredit {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: rgba(11, 76, 107, 0.72);
+  color: #fff;
+  font-size: 0.62rem;
 }
 
 .card-body {

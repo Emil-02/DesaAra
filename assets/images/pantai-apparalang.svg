@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-label="Ilustrasi pantai dengan terumbu karang">
-  <defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#cdeeea"/><stop offset="1" stop-color="#fff0d5"/></linearGradient><linearGradient id="l" x2="0" y2="1"><stop stop-color="#7fd3d2"/><stop offset="1" stop-color="#14788f"/></linearGradient></defs>
-  <rect width="400" height="280" fill="url(#s)"/>
-  <path d="M0 120 Q130 104 260 126 T400 118 V280 H0Z" fill="url(#l)"/>
-  <path d="M0 196 Q130 176 260 200 T400 190 V280 H0Z" fill="#f6e2bb"/>
-  <path d="M52 206 q14-30 28 0 M108 214 q16-36 32 0 M300 208 q14-28 28 0" fill="none" stroke="#e27253" stroke-width="6" stroke-linecap="round" opacity=".7"/>
-  <path d="M0 156 Q100 142 200 160 T400 150" fill="none" stroke="#fff" stroke-width="5" opacity=".55"/>
-  <circle cx="330" cy="70" r="30" fill="#fff7df"/>
-</svg>

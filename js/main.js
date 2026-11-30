@@ -28,6 +28,7 @@ function buatKartu(wisata) {
       <div class="card-media">
         <img src="${wisata.gambar}" alt="${wisata.alt}" width="400" height="280">
         <span class="card-tag">${wisata.labelKategori}</span>
+        <span class="card-kredit">${wisata.kredit}</span>
       </div>
       <div class="card-body">
         <h3>${wisata.nama}</h3>
