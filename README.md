@@ -19,7 +19,7 @@ DesaAra/
 ├── js/data.js            # data wisata, FAQ, alias, dan knowledge base chatbot
 ├── js/main.js            # render kartu, filter, dan menu navigasi
 ├── js/chatbot.js         # widget chat dan pencocokan kata kunci
-├── assets/images/        # placeholder SVG objek wisata
+├── assets/images/        # foto objek wisata dalam format WebP
 ├── .nojekyll             # agar GitHub Pages tidak memproses file dengan underscore
 └── README.md
 ```
@@ -37,9 +37,11 @@ Lalu buka `http://localhost:8000` di browser.
 
 Website di-deploy menggunakan GitHub Pages dari branch `main`. Setiap push ke `main` akan memperbarui situs yang tayang.
 
-## Mengganti gambar
+## Gambar dan kredit
 
-Semua gambar di `assets/images/` adalah placeholder SVG. Ganti file dengan foto asli Desa Ara dengan nama berkas yang sama, lalu perbarui nilai `gambar` dan `alt` di `js/data.js` jika nama berkas berubah.
+Foto di `assets/images/` berasal dari Disparpora Kabupaten Bulukumba, Genpi (IG @ardylastt, @unielizeer, travelingyuk.com), dan Wikimedia Commons (Midori, Dave Bunnell, Abusalwasalmanshakila). Kredit juga ditampilkan di bawah tiap foto pada halaman.
+
+Gua So'bolang dan Tahura Ara memakai foto ilustrasi karena foto khusus kedua lokasi tersebut belum tersedia. Jika kamu memiliki foto asli, ganti berkas WebP dengan nama yang sama dan perbarui `alt` serta `kredit` di `js/data.js`.
 
 ## Mengubah jawaban chatbot
 

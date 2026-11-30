@@ -22,12 +22,13 @@ const wisataGrid = document.getElementById("wisata-grid");
 const wisataEmpty = document.getElementById("wisata-empty");
 const filterButtons = document.querySelectorAll(".filter-btn");
 
-function buatKartu(wisata) {
+function buatKartu(wisata, indeks) {
   return `
     <article class="wisata-card" data-kategori="${wisata.kategori}">
       <div class="card-media">
         <img src="${wisata.gambar}" alt="${wisata.alt}" width="400" height="280">
         <span class="card-tag">${wisata.labelKategori}</span>
+        <span class="card-nomor">${String(indeks + 1).padStart(2, "0")}</span>
         <span class="card-kredit">${wisata.kredit}</span>
       </div>
       <div class="card-body">
@@ -48,7 +49,7 @@ function buatKartu(wisata) {
 function renderWisata(filter = "semua") {
   if (!wisataGrid) return;
   const daftar = filter === "semua" ? DESTINASI : DESTINASI.filter((wisata) => wisata.kategori === filter);
-  wisataGrid.innerHTML = daftar.map(buatKartu).join("");
+  wisataGrid.innerHTML = daftar.map((wisata, indeks) => buatKartu(wisata, indeks)).join("");
   wisataEmpty.hidden = daftar.length > 0;
 }
 

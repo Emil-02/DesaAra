@@ -1,16 +1,16 @@
 :root {
-  --laut: #0b4c6b;
-  --laut-muda: #147a93;
-  --teal: #1b8a9e;
-  --pasir: #fbf7f0;
-  --kertas: #ffffff;
-  --tinta: #15303a;
-  --tinta-muda: #5d727a;
+  --laut: #123c4a;
+  --laut-muda: #1d6577;
+  --teal: #2c7f88;
+  --pasir: #f6f0e4;
+  --kertas: #fffdf8;
+  --tinta: #1d2d33;
+  --tinta-muda: #66767a;
   --cadas: #b98c6b;
-  --karang: #e27253;
-  --garis: #e4e0d7;
-  --bayang: 0 18px 50px rgba(11, 76, 107, 0.12);
-  --radius: 22px;
+  --karang: #d4664a;
+  --garis: #ded5c5;
+  --bayang: 0 18px 45px rgba(18, 60, 74, 0.14);
+  --radius: 18px;
 }
 
 *,
@@ -26,28 +26,30 @@ html {
 
 body {
   margin: 0;
-  background: var(--pasir);
+  background-color: var(--pasir);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
   color: var(--tinta);
-  font-family: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
 }
 
 h1, h2, h3 {
-  font-family: "Playfair Display", Georgia, serif;
-  line-height: 1.15;
+  font-family: "Fraunces", Georgia, serif;
+  font-optical-sizing: auto;
+  line-height: 1.12;
   margin: 0;
 }
 
 p { margin: 0; }
-img { max-width: 100%; }
+img { max-width: 100%; height: auto; }
 a { color: inherit; text-decoration: none; }
 button { font: inherit; }
 
 a:focus-visible,
 button:focus-visible,
 input:focus-visible {
-  outline: 3px solid rgba(27, 138, 158, 0.45);
+  outline: 3px solid rgba(44, 127, 136, 0.45);
   outline-offset: 3px;
 }
 
@@ -187,8 +189,8 @@ input:focus-visible {
   overflow: hidden;
   padding: 88px 0 76px;
   background:
-    radial-gradient(circle at 8% 12%, rgba(27, 138, 158, 0.16), transparent 34%),
-    radial-gradient(circle at 92% 88%, rgba(226, 114, 83, 0.12), transparent 38%);
+    radial-gradient(circle at 8% 12%, rgba(44, 127, 136, 0.14), transparent 34%),
+    radial-gradient(circle at 92% 88%, rgba(212, 102, 74, 0.12), transparent 38%);
 }
 
 .hero-grid {
@@ -214,9 +216,24 @@ input:focus-visible {
 }
 
 .hero h1 em {
+  position: relative;
   display: block;
+  width: fit-content;
   font-style: italic;
   color: var(--karang);
+}
+
+.hero h1 em::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 6%;
+  bottom: -4px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--karang);
+  opacity: 0.4;
+  transform: rotate(-1.5deg);
 }
 
 .hero-lead {
@@ -240,7 +257,7 @@ input:focus-visible {
   gap: 10px;
   min-height: 52px;
   padding: 0 24px;
-  border-radius: 14px;
+  border-radius: 4px 16px 4px 16px;
   font-size: 0.92rem;
   font-weight: 700;
   border: 1px solid transparent;
@@ -252,7 +269,7 @@ input:focus-visible {
 .btn-primary {
   background: var(--laut);
   color: #fff;
-  box-shadow: 0 12px 24px rgba(11, 76, 107, 0.2);
+  box-shadow: 0 12px 24px rgba(18, 60, 74, 0.2);
 }
 
 .btn-primary:hover { background: var(--laut-muda); }
@@ -280,57 +297,127 @@ input:focus-visible {
 
 .hero-visual {
   position: relative;
-  border-radius: 30px;
-  overflow: hidden;
-  box-shadow: var(--bayang);
-  background: var(--laut);
+  padding: 0 24px 48px 0;
 }
 
-.hero-visual img {
+.hero-foto-utama {
+  position: relative;
+  overflow: hidden;
+  border-radius: 5px 34px 5px 34px;
+  background: var(--laut);
+  box-shadow: var(--bayang);
+}
+
+.hero-foto-utama img {
   display: block;
   width: 100%;
-  height: 100%;
+  aspect-ratio: 4 / 3.1;
   object-fit: cover;
-  aspect-ratio: 3 / 2.6;
 }
 
 .hero-badge {
   position: absolute;
-  top: 18px;
-  left: 18px;
+  top: 16px;
+  left: 16px;
   display: inline-flex;
   align-items: center;
   gap: 9px;
-  padding: 10px 15px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.92);
-  font-size: 0.78rem;
+  padding: 9px 14px;
+  border-radius: 4px 14px 4px 14px;
+  background: rgba(255, 253, 248, 0.94);
+  font-size: 0.76rem;
   font-weight: 700;
   box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+  transform: rotate(-2deg);
 }
 
 .badge-dot {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #2bb673;
-  box-shadow: 0 0 0 4px rgba(43, 182, 115, 0.16);
+  background: #4e9b6d;
+  box-shadow: 0 0 0 4px rgba(78, 155, 109, 0.16);
 }
 
 .hero-caption {
   position: absolute;
-  inset: auto 18px 18px;
-  padding: 14px 18px;
-  border-radius: 16px;
-  background: rgba(11, 76, 107, 0.78);
+  inset: auto 16px 16px auto;
+  max-width: 62%;
+  padding: 12px 16px;
+  border-radius: 4px 14px 4px 14px;
+  background: rgba(18, 60, 74, 0.82);
   color: #fff;
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   backdrop-filter: blur(8px);
 }
 
 .hero-caption span {
   color: rgba(255, 255, 255, 0.68);
   font-size: 0.74rem;
+}
+
+.hero-foto-kecil {
+  position: absolute;
+  left: -24px;
+  bottom: 0;
+  z-index: 2;
+  width: 46%;
+  padding: 8px 8px 0;
+  background: var(--kertas);
+  border: 1px solid var(--garis);
+  border-radius: 3px;
+  box-shadow: 0 16px 32px rgba(18, 60, 74, 0.22);
+  transform: rotate(-4deg);
+}
+
+.hero-foto-kecil img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.hero-foto-kecil span {
+  display: block;
+  padding: 7px 0 4px;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 0.78rem;
+  text-align: center;
+}
+
+.hero-stiker {
+  position: absolute;
+  top: -20px;
+  right: -8px;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  width: 106px;
+  height: 106px;
+  border-radius: 50%;
+  background: var(--karang);
+  color: #fff;
+  text-align: center;
+  font-size: 0.66rem;
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: 0.06em;
+  box-shadow: 0 10px 24px rgba(212, 102, 74, 0.35);
+  transform: rotate(11deg);
+}
+
+.hero-stiker strong { font-size: 0.88rem; }
+
+.hero-vertikal {
+  position: absolute;
+  right: -10px;
+  bottom: 78px;
+  writing-mode: vertical-rl;
+  font-size: 0.62rem;
+  letter-spacing: 0.16em;
+  color: var(--tinta-muda);
+  text-transform: uppercase;
+  transform: rotate(180deg);
 }
 
 .section { padding: 96px 0; }
@@ -340,6 +427,18 @@ input:focus-visible {
 .section-head h2 {
   font-size: clamp(2rem, 3.6vw, 3rem);
   letter-spacing: -0.015em;
+}
+
+.section-head h2::after {
+  content: "";
+  display: block;
+  width: 78px;
+  height: 6px;
+  margin-top: 14px;
+  border-radius: 50%;
+  background: var(--karang);
+  opacity: 0.55;
+  transform: rotate(-1.5deg);
 }
 
 .section-lead {
@@ -370,18 +469,31 @@ input:focus-visible {
   align-items: center;
   padding: 8px 14px;
   border-radius: 999px;
-  background: rgba(27, 138, 158, 0.1);
+  background: rgba(44, 127, 136, 0.11);
   color: var(--laut);
   font-size: 0.78rem;
   font-weight: 700;
+  border-radius: 4px 12px 4px 12px;
 }
 
 .info-card {
+  position: relative;
   background: var(--kertas);
   border: 1px solid var(--garis);
-  border-radius: var(--radius);
+  border-radius: 5px 26px 5px 26px;
   padding: 32px;
   box-shadow: var(--bayang);
+  transform: rotate(0.6deg);
+}
+
+.catatan-tangan {
+  margin-top: 18px;
+  padding: 12px 14px;
+  border-left: 3px solid var(--karang);
+  background: rgba(212, 102, 74, 0.07);
+  color: var(--tinta-muda);
+  font-size: 0.78rem;
+  font-style: italic;
 }
 
 .info-card h3 { font-size: 1.4rem; margin-bottom: 18px; }
@@ -412,7 +524,7 @@ input:focus-visible {
   align-items: center;
   gap: 9px;
   padding: 10px 18px;
-  border-radius: 999px;
+  border-radius: 4px 14px 4px 14px;
   border: 1px solid var(--garis);
   background: var(--kertas);
   color: var(--tinta-muda);
@@ -426,15 +538,16 @@ input:focus-visible {
   font-size: 0.7rem;
   padding: 2px 8px;
   border-radius: 999px;
-  background: rgba(11, 76, 107, 0.08);
+  background: rgba(18, 60, 74, 0.08);
 }
 
 .filter-btn:hover { border-color: var(--teal); color: var(--laut); }
 
 .filter-btn.aktif {
-  background: var(--laut);
-  border-color: var(--laut);
+  background: var(--karang);
+  border-color: var(--karang);
   color: #fff;
+  transform: rotate(-1.5deg);
 }
 
 .filter-btn.aktif span { background: rgba(255, 255, 255, 0.2); }
@@ -450,10 +563,15 @@ input:focus-visible {
   flex-direction: column;
   background: var(--kertas);
   border: 1px solid var(--garis);
-  border-radius: var(--radius);
+  border-radius: 5px 24px 5px 24px;
   overflow: hidden;
-  box-shadow: 0 8px 24px rgba(11, 76, 107, 0.07);
+  box-shadow: 0 8px 24px rgba(18, 60, 74, 0.07);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.wisata-card:nth-child(3n + 2) {
+  margin-top: 28px;
+  border-radius: 24px 5px 24px 5px;
 }
 
 .wisata-card:hover {
@@ -472,6 +590,7 @@ input:focus-visible {
   width: 100%;
   aspect-ratio: 400 / 280;
   object-fit: cover;
+  filter: saturate(0.96) contrast(1.03);
   transition: transform 0.4s ease;
 }
 
@@ -496,10 +615,20 @@ input:focus-visible {
   right: 12px;
   bottom: 12px;
   padding: 4px 8px;
-  border-radius: 6px;
-  background: rgba(11, 76, 107, 0.72);
+  border-radius: 4px 8px 4px 8px;
+  background: rgba(18, 60, 74, 0.74);
   color: #fff;
   font-size: 0.62rem;
+}
+
+.card-nomor {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.15rem;
+  color: #fff;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
 }
 
 .card-body {
@@ -535,7 +664,7 @@ input:focus-visible {
 .card-aktivitas li {
   padding: 5px 10px;
   border-radius: 8px;
-  background: rgba(27, 138, 158, 0.09);
+  background: rgba(44, 127, 136, 0.1);
   color: var(--laut);
   font-size: 0.72rem;
   font-weight: 600;
@@ -571,16 +700,33 @@ input:focus-visible {
 }
 
 .unesco-banner {
+  position: relative;
   display: grid;
   grid-template-columns: auto 1fr auto;
   align-items: center;
   gap: 28px;
   margin-bottom: 40px;
   padding: 34px 38px;
-  border-radius: var(--radius);
-  background: linear-gradient(120deg, var(--laut), #126c85);
+  overflow: hidden;
+  border-radius: 5px 28px 5px 28px;
+  background: var(--laut);
   color: #fff;
   box-shadow: var(--bayang);
+}
+
+.unesco-foto {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.24;
+  filter: grayscale(0.35);
+}
+
+.unesco-banner > :not(.unesco-foto) {
+  position: relative;
+  z-index: 1;
 }
 
 .unesco-mark {
@@ -588,18 +734,19 @@ input:focus-visible {
   place-items: center;
   width: 92px;
   height: 92px;
-  border: 2px solid rgba(255, 255, 255, 0.55);
+  border: 2px dashed rgba(255, 255, 255, 0.7);
   border-radius: 50%;
-  font-size: 0.78rem;
+  font-size: 0.72rem;
   font-weight: 800;
   letter-spacing: 0.12em;
+  transform: rotate(-8deg);
 }
 
-.unesco-copy .eyebrow { color: #ffd9a8; }
+.unesco-copy .eyebrow { color: #ffd2a6; }
 .unesco-copy h3 { font-size: 1.7rem; margin-bottom: 10px; }
 
 .unesco-copy p:last-child {
-  color: rgba(255, 255, 255, 0.82);
+  color: rgba(255, 255, 255, 0.86);
   font-size: 0.92rem;
   max-width: 72ch;
 }
@@ -607,26 +754,36 @@ input:focus-visible {
 .unesco-copy strong { color: #fff; }
 
 .unesco-tahun {
-  font-family: "Playfair Display", Georgia, serif;
+  font-family: "Fraunces", Georgia, serif;
   font-size: 3rem;
   font-weight: 700;
-  opacity: 0.32;
+  opacity: 0.4;
+  transform: rotate(5deg);
 }
 
 .budaya-grid,
 .kuliner-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
+  gap: 16px;
 }
 
 .budaya-card,
 .kuliner-card {
   padding: 26px;
-  border-radius: 18px;
   background: var(--kertas);
   border: 1px solid var(--garis);
 }
+
+.budaya-card {
+  border-radius: 5px 20px 5px 20px;
+  box-shadow: 0 6px 18px rgba(18, 60, 74, 0.06);
+  transition: transform 0.2s ease;
+}
+
+.budaya-card:nth-child(even) { transform: rotate(0.7deg); }
+.budaya-card:nth-child(odd) { transform: rotate(-0.5deg); }
+.budaya-card:hover { transform: rotate(0) translateY(-3px); }
 
 .budaya-card::before {
   content: attr(data-nomor);
@@ -635,8 +792,8 @@ input:focus-visible {
   width: 42px;
   height: 42px;
   margin-bottom: 18px;
-  border-radius: 12px;
-  background: rgba(226, 114, 83, 0.12);
+  border-radius: 50% 40% 55% 45%;
+  background: rgba(212, 102, 74, 0.14);
   color: var(--karang);
   font-size: 0.8rem;
   font-weight: 800;
@@ -653,19 +810,29 @@ input:focus-visible {
 
 .kuliner { margin-top: 72px; }
 
+.kuliner-grid {
+  gap: 0;
+  border-top: 2px solid var(--tinta);
+  border-bottom: 2px solid var(--tinta);
+  background: rgba(255, 253, 248, 0.55);
+}
+
 .kuliner-card {
   display: flex;
   flex-direction: column;
-  border-style: dashed;
-  border-color: rgba(27, 138, 158, 0.4);
+  border: 0;
+  border-right: 1px dashed var(--garis);
+  border-radius: 0;
 }
 
+.kuliner-card:last-child { border-right: 0; }
 .kuliner-card p { margin-bottom: 18px; }
 
 .harga {
   margin-top: auto;
   color: var(--karang);
-  font-weight: 800;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.05rem;
 }
 
 .akses-grid {
@@ -675,17 +842,33 @@ input:focus-visible {
 }
 
 .akses-card {
+  position: relative;
   padding: 28px;
-  border-radius: 18px;
   background: var(--kertas);
   border: 1px solid var(--garis);
-  border-top: 4px solid var(--teal);
+  border-radius: 5px 20px 5px 20px;
+  transition: transform 0.2s ease;
 }
+
+.akses-card::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 26px;
+  width: 74px;
+  height: 18px;
+  background: rgba(185, 140, 107, 0.32);
+  transform: rotate(-3deg);
+}
+
+.akses-card:nth-child(2) { transform: rotate(0.6deg); }
+.akses-card:nth-child(3) { transform: rotate(-0.5deg); }
+.akses-card:hover { transform: rotate(0) translateY(-3px); }
 
 .akses-label {
   display: inline-block;
   margin-bottom: 12px;
-  color: var(--teal);
+  color: var(--karang);
   font-size: 0.72rem;
   font-weight: 800;
   text-transform: uppercase;
@@ -774,7 +957,7 @@ input:focus-visible {
   color: #fff;
   font-size: 0.9rem;
   font-weight: 800;
-  box-shadow: 0 14px 30px rgba(226, 114, 83, 0.4);
+  box-shadow: 0 14px 30px rgba(212, 102, 74, 0.35);
   cursor: pointer;
   transition: transform 0.2s ease;
 }
@@ -795,7 +978,7 @@ input:focus-visible {
   background: var(--kertas);
   border: 1px solid var(--garis);
   border-radius: 22px;
-  box-shadow: 0 24px 60px rgba(11, 76, 107, 0.24);
+  box-shadow: 0 24px 60px rgba(18, 60, 74, 0.24);
 }
 
 .chat-panel[hidden] { display: none; }
@@ -816,7 +999,7 @@ input:focus-visible {
   height: 38px;
   border-radius: 50%;
   background: var(--karang);
-  font-family: "Playfair Display", Georgia, serif;
+  font-family: "Fraunces", Georgia, serif;
   font-weight: 700;
 }
 
@@ -921,7 +1104,7 @@ input:focus-visible {
 }
 
 .chat-form input:focus {
-  outline: 2px solid rgba(27, 138, 158, 0.35);
+  outline: 2px solid rgba(44, 127, 136, 0.35);
   border-color: var(--teal);
 }
 
@@ -980,6 +1163,12 @@ input:focus-visible {
   .kuliner-grid { grid-template-columns: repeat(2, 1fr); }
   .unesco-banner { grid-template-columns: auto 1fr; }
   .unesco-tahun { display: none; }
+  .wisata-card:nth-child(3n + 2) { margin-top: 0; }
+  .kuliner-card:nth-child(2) { border-right: 0; }
+  .kuliner-card:nth-child(3) {
+    grid-column: 1 / -1;
+    border-top: 1px dashed var(--garis);
+  }
   .akses-grid { grid-template-columns: repeat(2, 1fr); }
   .kontak-grid { grid-template-columns: 1fr; }
 }
@@ -1017,8 +1206,19 @@ input:focus-visible {
   .wisata-grid,
   .budaya-grid,
   .kuliner-grid { grid-template-columns: 1fr; }
+  .wisata-card:nth-child(3n + 2) { margin-top: 0; }
+  .info-card,
+  .akses-card,
+  .budaya-card { transform: none; }
+  .kuliner-card { border-right: 0; border-bottom: 1px dashed var(--garis); }
+  .kuliner-card:last-child { border-bottom: 0; }
   .unesco-banner { grid-template-columns: 1fr; gap: 16px; padding: 26px; }
   .unesco-mark { width: 64px; height: 64px; font-size: 0.65rem; }
+  .hero-visual { padding: 0 12px 36px 0; }
+  .hero-foto-kecil { left: -10px; width: 48%; }
+  .hero-stiker { top: -14px; right: -4px; width: 84px; height: 84px; font-size: 0.58rem; }
+  .hero-stiker strong { font-size: 0.74rem; }
+  .hero-vertikal { display: none; }
   .filter-btn { padding: 9px 14px; }
   .kuliner { margin-top: 56px; }
   .akses-grid { grid-template-columns: 1fr; }
