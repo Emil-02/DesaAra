@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-label="Ilustrasi hutan raya dengan pepohonan">
+  <defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#dff0d9"/><stop offset="1" stop-color="#f7f0d8"/></linearGradient></defs>
+  <rect width="400" height="280" fill="url(#s)"/>
+  <circle cx="320" cy="58" r="30" fill="#fff6d5"/>
+  <path d="M0 190 Q90 130 180 184 T400 166 V280 H0Z" fill="#7ba982" opacity=".7"/>
+  <path d="M0 220 Q110 170 220 214 T400 200 V280 H0Z" fill="#3f7a5f"/>
+  <path d="M70 220 v-70 M70 168 l-30 34 M70 168 l30 34" stroke="#4a3a2c" stroke-width="9" stroke-linecap="round"/>
+  <path d="M140 226 v-84 M140 158 l-34 40 M140 158 l34 40" stroke="#4a3a2c" stroke-width="10" stroke-linecap="round"/>
+  <path d="M300 222 v-76 M300 162 l-30 34 M300 162 l30 34" stroke="#4a3a2c" stroke-width="9" stroke-linecap="round"/>
+</svg>

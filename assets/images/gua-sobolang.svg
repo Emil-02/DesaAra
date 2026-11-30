@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-label="Ilustrasi gua dengan stalaktit">
+  <defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#5b6f68"/><stop offset="1" stop-color="#1b2c2e"/></linearGradient></defs>
+  <rect width="400" height="280" fill="#94a99f"/>
+  <path d="M40 280 V0 H360 V280Z" fill="#7c9188"/>
+  <path d="M92 280 Q104 110 200 104 Q296 110 308 280Z" fill="url(#g)"/>
+  <path d="M128 280 Q138 160 200 154 Q262 160 272 280Z" fill="#0e1e20"/>
+  <path d="M128 108 l10 50 14-52 16 54 14-56 18 56 16-52 14 50 16-46" fill="#d6c4a2" opacity=".7"/>
+  <path d="M270 108 l-10 50 -14-52 -16 54" fill="#d6c4a2" opacity=".35"/>
+  <ellipse cx="200" cy="252" rx="58" ry="16" fill="#2f8b99" opacity=".7"/>
+</svg>

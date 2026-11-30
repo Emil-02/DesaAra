@@ -98,6 +98,25 @@
         </div>
       </div>
     </section>
+    <section class="section wisata" id="wisata">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Yang bisa kamu jelajahi</p>
+          <h2>Enam sudut Ara yang sayang dilewatkan</h2>
+          <p class="section-lead">Dari tebing yang menantang sampai gua dan hutan adat. Pilih kategori untuk memfilter destinasi.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter objek wisata">
+          <button class="filter-btn aktif" type="button" data-filter="semua" aria-pressed="true">Semua <span>6</span></button>
+          <button class="filter-btn" type="button" data-filter="pantai" aria-pressed="false">Pantai &amp; Laut <span>3</span></button>
+          <button class="filter-btn" type="button" data-filter="gua" aria-pressed="false">Gua <span>2</span></button>
+          <button class="filter-btn" type="button" data-filter="hutan" aria-pressed="false">Hutan <span>1</span></button>
+        </div>
+
+        <div class="wisata-grid" id="wisata-grid"></div>
+        <p class="wisata-empty" id="wisata-empty" hidden>Belum ada wisata pada kategori ini.</p>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -107,6 +126,7 @@
     </div>
   </footer>
 
+  <script src="js/data.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

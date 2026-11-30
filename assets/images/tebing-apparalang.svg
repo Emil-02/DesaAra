@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-label="Ilustrasi tebing cadas di atas laut">
+  <defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#ffe2bb"/><stop offset="1" stop-color="#a9dadd"/></linearGradient><linearGradient id="l" x2="0" y2="1"><stop stop-color="#2b93a8"/><stop offset="1" stop-color="#0d4d6a"/></linearGradient></defs>
+  <rect width="400" height="280" fill="url(#s)"/>
+  <circle cx="318" cy="66" r="34" fill="#fff3d2"/>
+  <path d="M0 150 Q100 130 200 152 T400 144 V280 H0Z" fill="url(#l)"/>
+  <path d="M0 280 V60 L70 48 L112 108 L168 92 L215 168 L250 280Z" fill="#a97a5c"/>
+  <path d="M0 280 V60 L70 48 L112 108" fill="none" stroke="#e2bd9c" stroke-width="4" opacity=".6"/>
+  <path d="M0 205 Q90 188 180 208 T360 200" fill="none" stroke="#fff" stroke-width="4" opacity=".4"/>
+  <path d="M270 280 L300 165 L360 145 L400 180 V280Z" fill="#765c4f" opacity=".9"/>
+</svg>
