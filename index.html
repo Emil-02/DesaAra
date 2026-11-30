@@ -46,6 +46,7 @@
           <div class="hero-actions">
             <a class="btn btn-primary" href="#wisata">Jelajahi Wisata <span aria-hidden="true">→</span></a>
             <a class="btn btn-ghost" href="#profil">Kenali Desanya</a>
+            <button class="btn btn-ghost" type="button" id="cta-chatbot">Tanya Chatbot</button>
           </div>
           <dl class="hero-stats">
             <div><dt>Objek wisata</dt><dd>6+</dd></div>
@@ -251,7 +252,42 @@
     </div>
   </footer>
 
+  <button class="chat-buka" id="chat-buka" type="button" aria-label="Buka chatbot Desa Ara" aria-controls="chat-panel" aria-expanded="false">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 12a8 8 0 0 1-8 8H7l-4 2 1.2-4.2A8 8 0 1 1 20 12Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 11h6M9 14h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    <span>Tanya Ara</span>
+  </button>
+
+  <section class="chat-panel" id="chat-panel" aria-label="Chatbot Desa Ara" hidden>
+    <header class="chat-header">
+      <div class="chat-avatar" aria-hidden="true">A</div>
+      <div class="chat-header-copy">
+        <strong>Asisten Desa Ara</strong>
+        <small>Balasan otomatis · ARA BERSINAR</small>
+      </div>
+      <button class="chat-tutup" id="chat-tutup" type="button" aria-label="Tutup chatbot">&times;</button>
+    </header>
+
+    <div class="chat-pesan" id="chat-pesan" role="log" aria-live="polite" aria-relevant="additions"></div>
+
+    <div class="chat-cepat" id="chat-cepat" aria-label="Pertanyaan contoh">
+      <button type="button" data-pertanyaan="Wisata apa saja di Desa Ara?">Wisata apa saja?</button>
+      <button type="button" data-pertanyaan="Berapa harga tiketnya?">Tiket berapa?</button>
+      <button type="button" data-pertanyaan="Ceritakan tentang Gua Passohara">Gua Passohara</button>
+      <button type="button" data-pertanyaan="Bagaimana rute dari Makassar?">Rute dari Makassar</button>
+      <button type="button" data-pertanyaan="Bagaimana cara menghubungi desa?">Kontak desa</button>
+    </div>
+
+    <form class="chat-form" id="chat-form">
+      <label class="sr-only" for="chat-input">Tulis pertanyaanmu</label>
+      <input id="chat-input" type="text" placeholder="Tanya soal wisata Ara..." autocomplete="off">
+      <button type="submit" aria-label="Kirim pertanyaan">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m4 12 16-8-6 16-3-6-7-2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      </button>
+    </form>
+  </section>
+
   <script src="js/data.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/chatbot.js"></script>
 </body>
 </html>
