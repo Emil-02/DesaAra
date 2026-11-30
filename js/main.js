@@ -26,7 +26,7 @@ function buatKartu(wisata) {
   return `
     <article class="wisata-card" data-kategori="${wisata.kategori}">
       <div class="card-media">
-        <img src="${wisata.gambar}" alt="${wisata.alt}" loading="lazy" width="400" height="280">
+        <img src="${wisata.gambar}" alt="${wisata.alt}" width="400" height="280">
         <span class="card-tag">${wisata.labelKategori}</span>
       </div>
       <div class="card-body">

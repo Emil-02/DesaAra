@@ -44,6 +44,13 @@ img { max-width: 100%; }
 a { color: inherit; text-decoration: none; }
 button { font: inherit; }
 
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid rgba(27, 138, 158, 0.45);
+  outline-offset: 3px;
+}
+
 .container {
   width: min(1160px, calc(100% - 48px));
   margin-inline: auto;
@@ -101,9 +108,13 @@ button { font: inherit; }
 .brand-text {
   display: flex;
   flex-direction: column;
+}
+
+.brand-nama {
   font-size: 1.05rem;
   line-height: 1.15;
   font-weight: 600;
+  white-space: nowrap;
 }
 
 .brand-text strong { color: var(--karang); font-weight: 800; }
@@ -932,7 +943,7 @@ button { font: inherit; }
 .site-footer {
   background: var(--laut);
   color: rgba(255, 255, 255, 0.82);
-  padding: 34px 0;
+  padding: 34px 0 96px;
   font-size: 0.85rem;
 }
 
