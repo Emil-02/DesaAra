@@ -2,6 +2,10 @@
 
 Website statis untuk mengenalkan wisata, budaya, kuliner, dan informasi kunjungan **Desa Ara**, Kecamatan Bonto Bahari, Kabupaten Bulukumba, Sulawesi Selatan.
 
+**🌐 Lihat situsnya: [emil-02.github.io/DesaAra](https://emil-02.github.io/DesaAra/)**
+
+![Tampilan beranda website Desa Wisata Ara](docs/screenshot.webp)
+
 ## Fitur
 
 - Halaman utama responsif: hero, profil desa, objek wisata, budaya, kuliner, akses, dan kontak.
@@ -20,7 +24,9 @@ DesaAra/
 ├── js/main.js            # render kartu, filter, dan menu navigasi
 ├── js/chatbot.js         # widget chat dan pencocokan kata kunci
 ├── assets/images/        # foto objek wisata dalam format WebP
+├── docs/screenshot.webp  # screenshot untuk README
 ├── .nojekyll             # agar GitHub Pages tidak memproses file dengan underscore
+├── LICENSE               # MIT, hanya untuk kode
 └── README.md
 ```
 
@@ -61,3 +67,9 @@ WhatsApp: 0852-4270-1074
 Email: robbyamrullah.amir01@gmail.com
 
 Harga tiket dan jam buka perlu dikonfirmasi langsung ke pihak desa sebelum kunjungan.
+
+## Lisensi
+
+Kode (HTML, CSS, dan JavaScript) berlisensi [MIT](LICENSE).
+
+Lisensi MIT **tidak** berlaku untuk foto di `assets/images/` maupun yang tampak di `docs/screenshot.webp`. Foto-foto tersebut tetap milik pemegang hak masing-masing seperti tercantum di bagian [Gambar dan kredit](#gambar-dan-kredit). Jika kamu memakai ulang kode ini, ganti fotonya atau minta izin langsung kepada pemiliknya.
